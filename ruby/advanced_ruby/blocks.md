@@ -4,7 +4,7 @@ You are already familiar with Ruby blocks from the [Basic Enumerable Methods](ht
 
 A very quick recap of the basics that you should already be familiar with...
 
-<span id="block-basics">A block can be declared as a single-line or multi-line block. Ruby convention is to use `{}` for single-line blocks and `do..end` for multi-line blocks. You can pass parameters to a block by defining them inside pipes, i.e. `|arg1, arg2|`. You'll already know both forms from working with enumerable methods.</span>
+<span id="block-basics">A block can be declared as a single-line or multi-line block. Ruby convention is to use `{}` for single-line blocks and `do..end` for multi-line blocks. You can pass parameters to a block by defining them inside pipes, i.e. `|arg1, arg2|`. You'll already know both forms from working with enumerable methods. ok</span>
 
 ```ruby
 # Single-line block
